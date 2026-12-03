@@ -15,7 +15,7 @@ const Projects = () => {
 						</li>
 						<li className="content-list__item">
 							<h2 className="title-2">Backend</h2>
-							<p>NodeJS, MongoDB, Express.js, NPM, MongoDB</p>
+							<p>NodeJS, MongoDB, Express.js, NPM</p>
 						</li>
 					</ul>
 				</div>

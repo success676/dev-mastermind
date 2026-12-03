@@ -1,22 +1,30 @@
 {
   "files": {
     "main.css": "/dev-mastermind/static/css/main.1e614acd.css",
-    "main.js": "/dev-mastermind/static/js/main.be8b9067.js",
+    "main.js": "/dev-mastermind/static/js/main.154661a1.js",
     "static/js/787.328c1e5a.chunk.js": "/dev-mastermind/static/js/787.328c1e5a.chunk.js",
     "static/media/parallax-forest-big.jpg": "/dev-mastermind/static/media/parallax-forest-big.fc6046f4a64b8570ac65.jpg",
+    "static/media/shop-cailin-kelai-big.jpg": "/dev-mastermind/static/media/shop-cailin-kelai-big.6772a7496457fea63192.jpg",
+    "static/media/react-pizza-v2-big.jpg": "/dev-mastermind/static/media/react-pizza-v2-big.912dc554e2c8ae49f92a.jpg",
     "static/media/portfolio-big.jpg": "/dev-mastermind/static/media/portfolio-big.a9110f021d3634260f7e.jpg",
     "static/media/cyberaim-big.jpg": "/dev-mastermind/static/media/cyberaim-big.d921500c30ec017001ab.jpg",
     "static/media/site-candle-big.jpg": "/dev-mastermind/static/media/site-candle-big.71e4227ac0a8838f4338.jpg",
     "static/media/airpodsmax-big.jpg": "/dev-mastermind/static/media/airpodsmax-big.537c98ed0021f5d6191f.jpg",
     "static/media/react-shop-big.jpg": "/dev-mastermind/static/media/react-shop-big.1a8bfaf62fbc2685d838.jpg",
+    "static/media/blog-big.jpg": "/dev-mastermind/static/media/blog-big.bdeb99ae3c043289e081.jpg",
+    "static/media/todo-app-big.jpg": "/dev-mastermind/static/media/todo-app-big.c60f0711ccdd1c5494f4.jpg",
     "static/media/currency-converter-big.jpg": "/dev-mastermind/static/media/currency-converter-big.683b8ff2a49b4b60541a.jpg",
     "static/media/parallax-forest.jpg": "/dev-mastermind/static/media/parallax-forest.dd7fbcd27e1a82dab75d.jpg",
     "static/media/tetris-big.jpg": "/dev-mastermind/static/media/tetris-big.fb41e1fb9f240782ce65.jpg",
+    "static/media/react-pizza-v2.jpg": "/dev-mastermind/static/media/react-pizza-v2.dd6a80b40d8280f47967.jpg",
     "static/media/portfolio.jpg": "/dev-mastermind/static/media/portfolio.eda82548806ed545e12b.jpg",
     "static/media/cyberaim.jpg": "/dev-mastermind/static/media/cyberaim.fe251cac402261940796.jpg",
+    "static/media/shop-cailin-kelai.jpg": "/dev-mastermind/static/media/shop-cailin-kelai.20f517fce8ceebee2d14.jpg",
     "static/media/site-candle.jpg": "/dev-mastermind/static/media/site-candle.5072f5329abbf1f619a7.jpg",
     "static/media/airpodsmax.jpg": "/dev-mastermind/static/media/airpodsmax.300baa77fe1a590727b4.jpg",
     "static/media/react-shop.jpg": "/dev-mastermind/static/media/react-shop.e84f314235f98324a4b0.jpg",
+    "static/media/blog.jpg": "/dev-mastermind/static/media/blog.08c1c3f4aca41db8ae56.jpg",
+    "static/media/todo-app.jpg": "/dev-mastermind/static/media/todo-app.0f96dd6caeb7b48257b4.jpg",
     "static/media/header-bg.png": "/dev-mastermind/static/media/header-bg.5bf82a058f892ab7f237.png",
     "static/media/currency-converter.jpg": "/dev-mastermind/static/media/currency-converter.9b3dab37eaf49241a770.jpg",
     "static/media/tetris.jpg": "/dev-mastermind/static/media/tetris.2b6e5b4716716713ac07.jpg",
@@ -30,11 +38,11 @@
     "static/media/linkedIn.svg": "/dev-mastermind/static/media/linkedIn.55523f62797ddb51e960322dd47e5636.svg",
     "index.html": "/dev-mastermind/index.html",
     "main.1e614acd.css.map": "/dev-mastermind/static/css/main.1e614acd.css.map",
-    "main.be8b9067.js.map": "/dev-mastermind/static/js/main.be8b9067.js.map",
+    "main.154661a1.js.map": "/dev-mastermind/static/js/main.154661a1.js.map",
     "787.328c1e5a.chunk.js.map": "/dev-mastermind/static/js/787.328c1e5a.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.1e614acd.css",
-    "static/js/main.be8b9067.js"
+    "static/js/main.154661a1.js"
   ]
 }
