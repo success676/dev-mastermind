@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/dev-mastermind/static/css/main.1e614acd.css",
-    "main.js": "/dev-mastermind/static/js/main.ac078fce.js",
+    "main.js": "/dev-mastermind/static/js/main.154661a1.js",
     "static/js/787.328c1e5a.chunk.js": "/dev-mastermind/static/js/787.328c1e5a.chunk.js",
     "static/media/parallax-forest-big.jpg": "/dev-mastermind/static/media/parallax-forest-big.fc6046f4a64b8570ac65.jpg",
     "static/media/shop-cailin-kelai-big.jpg": "/dev-mastermind/static/media/shop-cailin-kelai-big.6772a7496457fea63192.jpg",
@@ -38,11 +38,11 @@
     "static/media/linkedIn.svg": "/dev-mastermind/static/media/linkedIn.55523f62797ddb51e960322dd47e5636.svg",
     "index.html": "/dev-mastermind/index.html",
     "main.1e614acd.css.map": "/dev-mastermind/static/css/main.1e614acd.css.map",
-    "main.ac078fce.js.map": "/dev-mastermind/static/js/main.ac078fce.js.map",
+    "main.154661a1.js.map": "/dev-mastermind/static/js/main.154661a1.js.map",
     "787.328c1e5a.chunk.js.map": "/dev-mastermind/static/js/787.328c1e5a.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.1e614acd.css",
-    "static/js/main.ac078fce.js"
+    "static/js/main.154661a1.js"
   ]
 }
