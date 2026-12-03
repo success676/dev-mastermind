@@ -1,12 +1,13 @@
-import {useParams} from "react-router-dom";
+import { useParams } from "react-router-dom";
 import BtnGitHub from "../components/btnGitHub/BtnGitHub";
-import {projects} from "./../helpers/projectsList"
+import BtnGoToProject from "../components/btnGoToProject/btnGoToProject";
+import { projects } from "./../helpers/projectsList";
 
 const Project = () => {
-	const {id} = useParams();
+	const { id } = useParams();
 	const project = projects[id];
 
-    return (
+	return (
 		<main className="section">
 			<div className="container">
 				<div className="project-details">
@@ -24,6 +25,10 @@ const Project = () => {
 
 					{project.gitHubLink && (
 						<BtnGitHub link={project.gitHubLink} />
+					)}
+
+					{project.gitHubPagesLink && (
+						<BtnGoToProject link={project.gitHubPagesLink} />
 					)}
 				</div>
 			</div>

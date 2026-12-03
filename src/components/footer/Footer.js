@@ -39,7 +39,7 @@ const Footer = () => {
 						</li> */}
           </ul>
           <div className="copyright">
-            <p>© 2025 DevMastermind</p>
+            <p>© 2026 DevMastermind</p>
           </div>
         </div>
       </div>

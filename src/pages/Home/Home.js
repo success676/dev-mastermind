@@ -7,6 +7,24 @@ import './style.css';
 
 const Home = () => {
   const projectRefs = useRef([]);
+  // Очищаем массив рефов при каждом рендере, чтобы не копить дубликаты
+  projectRefs.current = [];
+
+  // Функция для удобного добавления элемента в массив рефов
+  const addToRefs = (el) => {
+    if (el && !projectRefs.current.includes(el)) {
+      projectRefs.current.push(el);
+    }
+  };
+
+  // Сохраняем оригинальный индекс каждого проекта, чтобы ссылки на страницы работали верно
+  const projectsWithIndex = projects.map((project, originalIndex) => ({
+    ...project,
+    originalIndex,
+  }));
+
+  const featuredProjects = projectsWithIndex.filter((p) => p.featuredProjects);
+  const otherProjects = projectsWithIndex.filter((p) => !p.featuredProjects);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -28,11 +46,7 @@ const Home = () => {
       if (ref) observer.observe(ref);
     });
 
-    return () => {
-      projectRefs.current.forEach((ref) => {
-        if (ref) observer.unobserve(ref);
-      });
-    };
+    return () => observer.disconnect();
   }, []);
 
   return (
@@ -45,28 +59,50 @@ const Home = () => {
             <p className="section-subtitle">Explore my latest works and case studies</p>
           </div>
 
-          <ul className="projects">
-            {projects.map((project, index) => {
-              return (
+          <div className="section-header">
+            <h2 className="title-2">Featured Projects</h2>
+            <ul className="projects">
+              {featuredProjects.map((project, index) => (
                 <li
-                  key={index}
-                  ref={(el) => (projectRefs.current[index] = el)}
+                  key={project.title}
+                  ref={addToRefs}
                   className="project-item"
                   style={{ '--delay': `${index * 0.1}s` }}>
                   <Project
                     title={project.title}
                     img={project.img}
-                    index={index}
+                    index={project.originalIndex}
                     skills={project.skills || []}
                   />
                 </li>
-              );
-            })}
-          </ul>
+              ))}
+            </ul>
+          </div>
+
+          <div className="section-header">
+            <h2 className="title-2">Other Projects</h2>
+            <ul className="projects">
+              {otherProjects.map((project, index) => (
+                <li
+                  key={project.title}
+                  ref={addToRefs}
+                  className="project-item"
+                  style={{ '--delay': `${index * 0.1}s` }}>
+                  <Project
+                    title={project.title}
+                    img={project.img}
+                    index={project.originalIndex}
+                    skills={project.skills || []}
+                  />
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </main>
     </>
   );
 };
+
 
 export default Home;
